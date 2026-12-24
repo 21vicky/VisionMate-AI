@@ -1,17 +1,17 @@
 <div align="center">
 
-![CyberShield AI: machine learning DDoS detection](assets/snow-banner.svg)
+❄️ &nbsp; · &nbsp; ❅ &nbsp; · &nbsp; ❆ &nbsp; · &nbsp; ❄️ &nbsp; · &nbsp; ❅ &nbsp; · &nbsp; ❆ &nbsp; · &nbsp; ❄️
+
+![CyberShield AI: machine learning DDoS detection](assets/banner.svg)
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-Random%20Forest-F7931E?logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white)
 ![Dataset](https://img.shields.io/badge/Dataset-CIC--IDS2017-555)
 
-❄️ [Screenshots](#️-screenshots) · [Quick Start](#️-quick-start) · [Results](#️-results) · [Roadmap](#️-roadmap) ❄️
+❄️ &nbsp; · &nbsp; ❅ &nbsp; · &nbsp; ❆ &nbsp; · &nbsp; ❄️ &nbsp; · &nbsp; ❅ &nbsp; · &nbsp; ❆ &nbsp; · &nbsp; ❄️
 
 </div>
-
-![](assets/divider.svg)
 
 ## ❄️ What It Does
 
@@ -26,9 +26,8 @@ A DDoS attack floods a service with traffic until real users cannot reach it. Cy
 | 🧠 **Understand** | See the 15 features the model relies on most |
 | 📥 **Export** | Download detection reports |
 
-![](assets/divider.svg)
-
-## ❄️ Screenshots
+<details>
+<summary><b>❄️ Screenshots</b></summary>
 
 ### Dashboard
 ![Dashboard with dataset statistics and traffic distribution](assets/dashboard.png)
@@ -37,17 +36,16 @@ A DDoS attack floods a service with traffic until real users cannot reach it. Cy
 ![CSV upload and prediction results](assets/threat-detection.png)
 ![Validation of detection results](assets/threat-detection1.png)
 
-<details>
-<summary><b>Model Insights and About pages</b></summary>
 
 ![Feature importance view](assets/model-insights.png)
 ![About page](assets/about.png)
 
+
+
 </details>
 
-![](assets/divider.svg)
-
-## ❄️ Quick Start
+<details>
+<summary><b>❄️ Quick Start</b></summary>
 
 You need Python 3.10+, pip and Git.
 
@@ -85,9 +83,10 @@ streamlit run app.py       # open the dashboard
 
 The trained model should be saved at `models/cybershield_model.joblib`.
 
-![](assets/divider.svg)
+</details>
 
-## ❄️ How It Works
+<details>
+<summary><b>❄️ How It Works</b></summary>
 
 ```mermaid
 flowchart LR
@@ -107,7 +106,7 @@ flowchart LR
 
 Preprocessing handles missing values, infinite values, duplicate records and data type optimization.
 
-![](assets/divider.svg)
+</details>
 
 ## ❄️ Results
 
@@ -121,9 +120,8 @@ Preprocessing handles missing values, infinite values, duplicate records and dat
 > [!IMPORTANT]
 > These scores come from a random train/test split of **one dataset**. They do not show how the model performs on independent network traffic. Testing on unseen captures is still required.
 
-![](assets/divider.svg)
-
-## ❄️ Project Structure
+<details>
+<summary><b>❄️ Project Structure</b></summary>
 
 ```text
 CyberShield-AI/
@@ -141,7 +139,10 @@ CyberShield-AI/
 └── README.md
 ```
 
-## ❄️ Limitations
+</details>
+
+<details>
+<summary><b>❄️ Limitations</b></summary>
 
 - Detects only two classes: BENIGN and DDoS.
 - Needs CSV files with compatible network flow features.
@@ -149,7 +150,10 @@ CyberShield-AI/
 - Analyzes files offline and does not monitor live packets.
 - Is not validated for production use.
 
-## ❄️ Roadmap
+</details>
+
+<details>
+<summary><b>❄️ Roadmap</b></summary>
 
 - [ ] Test on independent traffic captures
 - [ ] Add multi-class intrusion detection
@@ -157,8 +161,19 @@ CyberShield-AI/
 - [ ] Add live traffic monitoring and alerts
 - [ ] Track model performance over time
 
-## ❄️ Developer
+</details>
+
+<details>
+<summary><b>❄️ Developer</b></summary>
 
 **Vignesh U.** · [GitHub](https://github.com/21vicky) · [LinkedIn](https://linkedin.com/in/vignesh1121)
 
 ⭐ If you find this project useful, consider starring the repository.
+
+</details>
+
+<div align="center">
+
+❄️ &nbsp; · &nbsp; ❅ &nbsp; · &nbsp; ❆ &nbsp; · &nbsp; ❄️ &nbsp; · &nbsp; ❅ &nbsp; · &nbsp; ❆ &nbsp; · &nbsp; ❄️
+
+</div>
