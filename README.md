@@ -1,20 +1,48 @@
-# 👁️ VisionMate AI
+<p align="center">
+  <img src="assets/hero.svg" alt="VisionMate AI" width="100%"/>
+</p>
 
-**AI-Powered Image Understanding & Visual Analysis**
+<p align="center">
+  <b>VisionMate AI</b> is an interactive computer vision application built with Python, Streamlit and Google's Gemini AI.<br/>
+  Upload an image or capture one with your camera, and get AI-generated visual insights in natural language.
+</p>
 
-VisionMate AI is an interactive computer vision application built with Python, Streamlit and Google's Gemini AI. It allows users to upload images and receive AI-generated visual insights through natural language.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
+  <img src="https://img.shields.io/badge/Status-Under%20Development-f59e0b?style=for-the-badge" alt="Status"/>
+</p>
 
-## ✨ Features
+---
 
-- 🖼️ **Image Upload** – Upload images for AI analysis.
-- 📸 **Camera Input** – Capture images for analysis.
-- 🤖 **AI-Powered Analysis** – Understand image content using Gemini AI.
-- 🔍 **Visual Understanding** – Extract meaningful information from images.
-- 💬 **Natural Language Insights** – Get easy-to-understand AI responses.
-- 📥 **Download Results** – Save generated analysis.
-- 🎨 **Interactive UI** – Clean, responsive and user-friendly interface.
+## ✨ What it can do
+
+<table>
+  <tr>
+    <td width="33%" valign="top">🖼️ <b>Image Upload</b><br/>Upload images for AI analysis</td>
+    <td width="33%" valign="top">📸 <b>Camera Input</b><br/>Capture images straight from your camera</td>
+    <td width="33%" valign="top">🤖 <b>AI-Powered Analysis</b><br/>Understand image content using Gemini AI</td>
+  </tr>
+  <tr>
+    <td valign="top">🔍 <b>Visual Understanding</b><br/>Extract meaningful information from images</td>
+    <td valign="top">💬 <b>Natural Language Insights</b><br/>Get easy-to-understand AI responses</td>
+    <td valign="top">📥 <b>Download Results</b><br/>Save the generated analysis</td>
+  </tr>
+</table>
+
+<p align="center">🎨 <b>Interactive UI</b> · Clean, responsive and user-friendly</p>
+
+---
 
 ## 🧠 Project Mind Map
+
+<p align="center">
+  <img src="assets/mindmap.svg" alt="VisionMate AI mind map" width="100%"/>
+</p>
+
+<details>
+<summary><b>🗺️ Original Mermaid mind map</b></summary>
 
 ```mermaid
 mindmap
@@ -48,7 +76,16 @@ mindmap
       GitHub
 ```
 
+</details>
+
 ## 🔄 Project Workflow
+
+<p align="center">
+  <img src="assets/workflow.svg" alt="VisionMate AI workflow" width="100%"/>
+</p>
+
+<details>
+<summary><b>🗺️ Original Mermaid flowchart</b></summary>
 
 ```mermaid
 flowchart TD
@@ -61,64 +98,36 @@ flowchart TD
     G --> H[Download Analysis]
 ```
 
+</details>
+
+---
+
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |
 |---|---|
-| Python | Core programming |
-| Streamlit | Web application |
-| Google Gemini API | AI image understanding |
-| Pillow (PIL) | Image processing |
-| Git & GitHub | Version control |
-
-## 📁 Project Structure
-
-```text
-VisionMate-AI/
-│
-├── app.py
-├── requirements.txt
-├── README.md
-├── ROADMAP.md
-├── DAILY_PROGRESS.md
-│
-├── .streamlit/
-│   └── secrets.toml
-│
-└── .gitignore
-```
-
-*Note: `secrets.toml` is kept locally and excluded from GitHub.*
+| 🐍 Python | Core programming |
+| 🖥️ Streamlit | Web application |
+| ✨ Google Gemini API | AI image understanding |
+| 🖼️ Pillow (PIL) | Image processing |
+| 🌱 Git & GitHub | Version control |
 
 ## 🚀 Installation & Setup
 
-**1. Clone the repository**
-
 ```bash
+# 1. Clone the repository
 git clone https://github.com/21vicky/VisionMate-AI.git
-```
 
-**2. Open the project folder**
-
-```bash
+# 2. Open the project folder
 cd VisionMate-AI
-```
 
-**3. Create a virtual environment**
-
-```bash
+# 3. Create a virtual environment
 python -m venv venv
-```
 
-**4. Activate the environment (Windows)**
-
-```bash
+# 4. Activate the environment (Windows)
 venv\Scripts\activate
-```
 
-**5. Install dependencies**
-
-```bash
+# 5. Install dependencies
 pip install -r requirements.txt
 ```
 
@@ -130,13 +139,40 @@ Create `.streamlit/secrets.toml` and add:
 GEMINI_API_KEY = "YOUR_GEMINI_API_KEY"
 ```
 
-Never upload your API key to GitHub.
+> [!CAUTION]
+> Never upload your API key to GitHub. `secrets.toml` is kept locally and excluded from the repository.
 
 **7. Run the application**
 
 ```bash
 streamlit run app.py
 ```
+
+## 📁 Project Structure
+
+<details>
+<summary><b>Click to expand</b></summary>
+
+```text
+VisionMate-AI/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── ROADMAP.md
+├── DAILY_PROGRESS.md
+│
+├── assets/                 # README banner, mind map and workflow animation
+│
+├── .streamlit/
+│   └── secrets.toml        # local only, excluded from GitHub
+│
+└── .gitignore
+```
+
+</details>
+
+---
 
 ## 🎯 Project Objective
 
@@ -146,21 +182,27 @@ To explore practical applications of Artificial Intelligence and Computer Vision
 
 **Under Development** 🚧
 
-Upcoming improvements:
-- More image-analysis capabilities
-- Improved AI response handling
-- Better error handling
-- Additional visual intelligence features
+**Upcoming improvements**
 
-## 👨‍💻 Developer
-
-**Vignesh U**
-
-- GitHub: [@21vicky](https://github.com/21vicky)
-- Project Repository: [VisionMate AI](https://github.com/21vicky/VisionMate-AI)
+- [ ] More image-analysis capabilities
+- [ ] Improved AI response handling
+- [ ] Better error handling
+- [ ] Additional visual intelligence features
 
 ---
 
-⭐ If you find this project interesting, consider giving the repository a star!
+## 👨‍💻 Developer
 
-**Built with curiosity, Python and AI.** 🚀
+<table>
+  <tr>
+    <td>
+      <b>Vignesh U</b><br/>
+      <sub>Built with curiosity, Python and AI 🚀</sub><br/><br/>
+      <a href="https://github.com/21vicky"><img src="https://img.shields.io/badge/GitHub-21vicky-181717?style=flat-square&logo=github"/></a>
+      <a href="https://github.com/21vicky/VisionMate-AI"><img src="https://img.shields.io/badge/Repo-VisionMate--AI-8E75B2?style=flat-square&logo=github"/></a>
+      <a href="https://linkedin.com/in/vignesh1121"><img src="https://img.shields.io/badge/LinkedIn-vignesh1121-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>⭐ If you find this project interesting, consider giving the repository a star!</sub></p>
