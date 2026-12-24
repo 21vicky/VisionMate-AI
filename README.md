@@ -1,208 +1,164 @@
-<p align="center">
-  <img src="assets/hero.svg" alt="VisionMate AI" width="100%"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <b>VisionMate AI</b> is an interactive computer vision application built with Python, Streamlit and Google's Gemini AI.<br/>
-  Upload an image or capture one with your camera, and get AI-generated visual insights in natural language.
-</p>
+![CyberShield AI: machine learning DDoS detection](assets/snow-banner.svg)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
-  <img src="https://img.shields.io/badge/Status-Under%20Development-f59e0b?style=for-the-badge" alt="Status"/>
-</p>
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-Random%20Forest-F7931E?logo=scikitlearn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white)
+![Dataset](https://img.shields.io/badge/Dataset-CIC--IDS2017-555)
 
----
+❄️ [Screenshots](#️-screenshots) · [Quick Start](#️-quick-start) · [Results](#️-results) · [Roadmap](#️-roadmap) ❄️
 
-## ✨ What it can do
+</div>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">🖼️ <b>Image Upload</b><br/>Upload images for AI analysis</td>
-    <td width="33%" valign="top">📸 <b>Camera Input</b><br/>Capture images straight from your camera</td>
-    <td width="33%" valign="top">🤖 <b>AI-Powered Analysis</b><br/>Understand image content using Gemini AI</td>
-  </tr>
-  <tr>
-    <td valign="top">🔍 <b>Visual Understanding</b><br/>Extract meaningful information from images</td>
-    <td valign="top">💬 <b>Natural Language Insights</b><br/>Get easy-to-understand AI responses</td>
-    <td valign="top">📥 <b>Download Results</b><br/>Save the generated analysis</td>
-  </tr>
-</table>
+![](assets/divider.svg)
 
-<p align="center">🎨 <b>Interactive UI</b> · Clean, responsive and user-friendly</p>
+## ❄️ What It Does
 
----
+A DDoS attack floods a service with traffic until real users cannot reach it. CyberShield AI reads network flow records from a CSV file and labels each one **BENIGN** or **DDoS**.
 
-## 🧠 Project Mind Map
+![Upload, validate, predict, classify, report](assets/pipeline.svg)
 
-<p align="center">
-  <img src="assets/mindmap.svg" alt="VisionMate AI mind map" width="100%"/>
-</p>
-
-<details>
-<summary><b>🗺️ Original Mermaid mind map</b></summary>
-
-```mermaid
-mindmap
-  root((VisionMate AI))
-    Frontend
-      Streamlit
-      Custom UI
-      Sidebar
-      Image Gallery
-      Camera Input
-    Image Processing
-      Image Upload
-      PIL
-      Image Conversion
-    AI Engine
-      Google Gemini API
-      Image Understanding
-      Prompt Engineering
-      AI Response
-    Output
-      Visual Insights
-      Natural Language Results
-      Download Analysis
-    Security
-      API Key
-      Secrets Management
-    Development
-      Python
-      VS Code
-      Git
-      GitHub
-```
-
-</details>
-
-## 🔄 Project Workflow
-
-<p align="center">
-  <img src="assets/workflow.svg" alt="VisionMate AI workflow" width="100%"/>
-</p>
-
-<details>
-<summary><b>🗺️ Original Mermaid flowchart</b></summary>
-
-```mermaid
-flowchart TD
-    A[Start VisionMate AI] --> B[Upload or Capture Image]
-    B --> C[Image Processing]
-    C --> D[Select Analysis Task]
-    D --> E[Send Image and Prompt to Gemini AI]
-    E --> F[AI Analyzes Image]
-    F --> G[Display Visual Insights]
-    G --> H[Download Analysis]
-```
-
-</details>
-
----
-
-## 🛠️ Tech Stack
-
-| Technology | Purpose |
+| | |
 |---|---|
-| 🐍 Python | Core programming |
-| 🖥️ Streamlit | Web application |
-| ✨ Google Gemini API | AI image understanding |
-| 🖼️ Pillow (PIL) | Image processing |
-| 🌱 Git & GitHub | Version control |
+| 🔍 **Detect** | Classify uploaded flows with confidence scores |
+| ✅ **Verify** | Compare actual and predicted labels, with a confusion matrix and classification report |
+| 🧠 **Understand** | See the 15 features the model relies on most |
+| 📥 **Export** | Download detection reports |
 
-## 🚀 Installation & Setup
+![](assets/divider.svg)
 
-```bash
-# 1. Clone the repository
-git clone https://github.com/21vicky/VisionMate-AI.git
+## ❄️ Screenshots
 
-# 2. Open the project folder
-cd VisionMate-AI
+### Dashboard
+![Dashboard with dataset statistics and traffic distribution](assets/dashboard.png)
 
-# 3. Create a virtual environment
-python -m venv venv
-
-# 4. Activate the environment (Windows)
-venv\Scripts\activate
-
-# 5. Install dependencies
-pip install -r requirements.txt
-```
-
-**6. Configure your Gemini API key**
-
-Create `.streamlit/secrets.toml` and add:
-
-```toml
-GEMINI_API_KEY = "YOUR_GEMINI_API_KEY"
-```
-
-> [!CAUTION]
-> Never upload your API key to GitHub. `secrets.toml` is kept locally and excluded from the repository.
-
-**7. Run the application**
-
-```bash
-streamlit run app.py
-```
-
-## 📁 Project Structure
+### Threat Detection
+![CSV upload and prediction results](assets/threat-detection.png)
+![Validation of detection results](assets/threat-detection1.png)
 
 <details>
-<summary><b>Click to expand</b></summary>
+<summary><b>Model Insights and About pages</b></summary>
+
+![Feature importance view](assets/model-insights.png)
+![About page](assets/about.png)
+
+</details>
+
+![](assets/divider.svg)
+
+## ❄️ Quick Start
+
+You need Python 3.10+, pip and Git.
+
+```bash
+git clone https://github.com/21vicky/CyberShield-AI.git
+cd CyberShield-AI
+python -m venv venv
+```
+
+Activate the environment:
+
+```powershell
+# Windows PowerShell
+.\venv\Scripts\Activate.ps1
+```
+
+```bash
+# macOS / Linux
+source venv/bin/activate
+```
+
+Install the dependencies:
+
+```bash
+pip install pandas numpy scikit-learn matplotlib seaborn streamlit joblib
+```
+
+Place your dataset at `data/network_traffic.csv`, then run:
+
+```bash
+python src/preprocess.py   # clean the data
+python src/train.py        # train and save the model
+streamlit run app.py       # open the dashboard
+```
+
+The trained model should be saved at `models/cybershield_model.joblib`.
+
+![](assets/divider.svg)
+
+## ❄️ How It Works
+
+```mermaid
+flowchart LR
+    subgraph Training
+        A[CIC-IDS2017 data] --> B[Clean and preprocess]
+        B --> C[Train Random Forest]
+        C --> D[(Saved model)]
+    end
+    subgraph Detection
+        E[Upload CSV] --> F[Validate features]
+        F --> G[Predict]
+        G --> H[BENIGN or DDoS]
+        H --> I[Report]
+    end
+    D --> G
+```
+
+Preprocessing handles missing values, infinite values, duplicate records and data type optimization.
+
+![](assets/divider.svg)
+
+## ❄️ Results
+
+![99.99% accuracy on a random split, 178,465 training samples, 44,617 testing samples, 78 features](assets/stats.svg)
+
+| Class | Meaning | Precision | Recall | F1-score |
+|---|---|---:|---:|---:|
+| BENIGN | Normal traffic | 99.98% | 100% | 99.99% |
+| DDoS | Attack traffic | 100% | 99.99% | 99.99% |
+
+> [!IMPORTANT]
+> These scores come from a random train/test split of **one dataset**. They do not show how the model performs on independent network traffic. Testing on unseen captures is still required.
+
+![](assets/divider.svg)
+
+## ❄️ Project Structure
 
 ```text
-VisionMate-AI/
-│
-├── app.py
-├── requirements.txt
-├── README.md
-├── ROADMAP.md
-├── DAILY_PROGRESS.md
-│
-├── assets/                 # README banner, mind map and workflow animation
-│
-├── .streamlit/
-│   └── secrets.toml        # local only, excluded from GitHub
-│
-└── .gitignore
+CyberShield-AI/
+├── app.py                  # Streamlit dashboard
+├── assets/                 # Images and screenshots
+├── data/
+│   ├── network_traffic.csv
+│   └── processed_traffic.csv
+├── models/
+│   └── cybershield_model.joblib
+├── src/
+│   ├── preprocess.py
+│   └── train.py
+├── .gitignore
+└── README.md
 ```
 
-</details>
+## ❄️ Limitations
 
----
+- Detects only two classes: BENIGN and DDoS.
+- Needs CSV files with compatible network flow features.
+- Processes up to 50,000 valid records per upload.
+- Analyzes files offline and does not monitor live packets.
+- Is not validated for production use.
 
-## 🎯 Project Objective
+## ❄️ Roadmap
 
-To explore practical applications of Artificial Intelligence and Computer Vision by building an interactive image-understanding platform using modern AI technologies.
+- [ ] Test on independent traffic captures
+- [ ] Add multi-class intrusion detection
+- [ ] Add explanations for individual predictions
+- [ ] Add live traffic monitoring and alerts
+- [ ] Track model performance over time
 
-## 📌 Project Status
+## ❄️ Developer
 
-**Under Development** 🚧
+**Vignesh U.** · [GitHub](https://github.com/21vicky) · [LinkedIn](https://linkedin.com/in/vignesh1121)
 
-**Upcoming improvements**
-
-- [ ] More image-analysis capabilities
-- [ ] Improved AI response handling
-- [ ] Better error handling
-- [ ] Additional visual intelligence features
-
----
-
-## 👨‍💻 Developer
-
-<table>
-  <tr>
-    <td>
-      <b>Vignesh U</b><br/>
-      <sub>Built with curiosity, Python and AI 🚀</sub><br/><br/>
-      <a href="https://github.com/21vicky"><img src="https://img.shields.io/badge/GitHub-21vicky-181717?style=flat-square&logo=github"/></a>
-      <a href="https://github.com/21vicky/VisionMate-AI"><img src="https://img.shields.io/badge/Repo-VisionMate--AI-8E75B2?style=flat-square&logo=github"/></a>
-      <a href="https://linkedin.com/in/vignesh1121"><img src="https://img.shields.io/badge/LinkedIn-vignesh1121-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-    </td>
-  </tr>
-</table>
-
-<p align="center"><sub>⭐ If you find this project interesting, consider giving the repository a star!</sub></p>
+⭐ If you find this project useful, consider starring the repository.
